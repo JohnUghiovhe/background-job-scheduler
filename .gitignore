@@ -22,16 +22,12 @@ client/.env.*.local
 !client/.env.example
 
 # Environment variables
-.env
-.env.production
-.env.local
-.env.*.local
+
 
 # Docker
 .docker
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -42,3 +38,4 @@ benchmark-results.json
 # temp directory
 .temp
 .tmp
+config.bat
